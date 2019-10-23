@@ -18,11 +18,13 @@ By moving a mouse cursor over a point in the chart, users can display exact x- a
 ## Linked Table
 Clicking on a point in the chart will open a table beside the chart that contains a detailed listing of all participant lab data. Each row of the table has summary data for a single measure for the selected participant, and includes, the measure name, a sparkline showing the measure's value over time, and an annotated numeric value summarizing the change in the measure between the selected time points. This linked table contains a standard set of default columns that appear consistently across all filters. When a point is clicked it is highlighted and the table header shows the participant ID and any other specified participant details. 
 
-## Regression Tests
+# Regression Tests
 
-Controls
+## Controls
+
 - Confirm that if the X or Y Measure filter is changed, the distribution of observations change.
 - Confirm that if the Baseline or Comparison Visit filters are changed, the distribution of observations change. 
+- Confirm that plotted values represent the change between baseline and comparison visits for the selected measures. (Clicking points and then mousing over values in the detail table should make this relatively easy to QC). 
 - Confirm that multi-select  (shift-click) in Visit Filters works as expected. Participant with multiple values should have their values averaged. Click a point and mouseover points in the the detail section to confirm. 
 - View x of x participants note at the bottom of the controls: check that it updates when filters are applied
 - Confirm that filters work as expected.  {"filters":[{"value_col":"SITE","label":"Site"}]}
@@ -31,7 +33,7 @@ Controls
 - Confirm that if you set initial X or Y Measure to an existent value (like IgE) and render, then the chart defaults to the specified measure, but with units attached. [[[TODO: ADD CODE]]]
 - Confirm that specifying a non-existent value for a required field (such as Measure/Medical Sign or Result) and rendering the charts results in a "variable does not exist error" printed to both the console and the container element, and the chart is then destroyed. [[[TODO: ADD CODE]]]
 
-Chart
+## Chart
 
 - Confirm that you can view a detailed listing of all measures for a participant by clicking on a point in the chart. 
 - Confirm that the clicked point is highlighted with a thick black border
@@ -39,7 +41,7 @@ Chart
 - Confirm that changing any control removes the detail table.  
 - Confirm that the points are not cut off on the edge of the chart.
 
-Data Listing
+## Data Listing
 
 - Confirm that Participant ID is displayed above the table
 - Confirm that updating the Details option displays additional metadata above the chart [[[TODO: ADD CODE]]]
