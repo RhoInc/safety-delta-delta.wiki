@@ -1,1 +1,4 @@
-Welcome to the safety-delta-delta wiki!
+# Overview
+safety-delta-delta is a JavaScript library built using Webcharts ([1](https://github.com/RhoInc/Webcharts), [2](https://github.com/RhoInc/webcharts-wrapper-boilerplate)) that creates a chart for exploring changes over time across multiple measures in clinical trial safety data.  See the project [README](https://github.com/RhoInc/safety-delta-delta/blob/master/README.md) for a non-technical overview of the tool, or [click here](https://rhoinc.github.io/delta-delta-histogram/test-page/) to try out a working example. 
+
+[![Safety Delta-Delta animation](https://user-images.githubusercontent.com/3680095/67397935-51e39880-f580-11e9-8ff0-a6ae930745eb.gif)](https://rhoinc.github.io/safety-delta-delta/test-page/)
